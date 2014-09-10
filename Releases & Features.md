@@ -8,7 +8,6 @@ This will be our first release where we intend to have a game that is working to
 - Full implementation of our Cardshifter game rules.
 - A playable console version of the game, where you can play both players.
 - A playable version with a graphical user interface, where the opponent is a simple AI-driven bot.
-- A working client and server connection.
 
 This release will not feature a game client that is connected to the server and it will not be polished, it is an alpha version.
 
