@@ -11,11 +11,17 @@ This will be our first release where we intend to have a game that is working to
 
 This release will not feature a game client that is connected to the server and it will not be polished, it is an alpha version.
 
+##### Alpha - 0.2
+This will be our second release where the intention is to have the networking working, it will feature the following changes over 0.1:
+
+- Some bug fixes in our Cardshifter game rule implementation.
+- A server
+- A GUI client that can connect to the server
+
 #### Upcoming features
 
 We have a lot of features planned for future releases, this is a non-exhaustive list of them:
 
-- A graphical client which connects to a server.
 - Extensive logging such that the game can be replayed.
 - A polished graphical interface.
 - Option to create custom cards.
