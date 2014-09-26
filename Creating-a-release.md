@@ -8,32 +8,34 @@ In order to create a release you have to at least do the following steps:
 
 3. Update all versions from every pom.xml file from *${oldmajor}-${oldminor}-SNAPSHOT* to *${major}-${minor}*.
 
-4. If you are planning to remove or add new released files, then update the .travis.yml configuration on key *deploy.file* and update the pom.xml of each of those projects to either remove or add the maven-dependency-plugin.
+4. Update the .travis.yml configuration to point to the JARs with new version number.
 
-5. Build the project locally, ensure that all files that should be released are present in Cardshifter/target and that they work.
+5. If you are planning to remove or add new released files, then update the .travis.yml configuration on key *deploy.file* and update the pom.xml of each of those projects to either remove or add the maven-dependency-plugin.
 
-6. Run inside Git Bash the command ```grep -ir '${oldmajor}-${oldminor}-SNAPSHOT' *``` and verify that it returns no matches.
+6. Build the project locally, ensure that all files that should be released are present in Cardshifter/target and that they work.
 
-7. Push the *release-${major}-${minor}* branch.
+7. Run inside Git Bash the command ```grep -ir '${oldmajor}-${oldminor}-SNAPSHOT' *``` and verify that it returns no matches.
 
-8. Pull changes from the *master* branch if present.
+8. Push the *release-${major}-${minor}* branch.
 
-9. Pull the *release-${major}-${minor}* branch into the *master* branch.
+9. Pull changes from the *master* branch if present.
 
-10. Test locally to confirm that the *master* branch still builds and works.
+10. Pull the *release-${major}-${minor}* branch into the *master* branch.
 
-11. Push the *master* branch.
+11. Test locally to confirm that the *master* branch still builds and works.
 
-12. Tag the latest commit on the master branch, for example with ```git tag -a ${major}-${minor} -m 'version ${major}-${minor}'```.
+12. Push the *master* branch.
 
-13. Push the tag, with ```git push --tags```.
+13. Tag the latest commit on the master branch, for example with ```git tag -a ${major}-${minor} -m 'version ${major}-${minor}'```.
 
-14. Verify that the tag shows up under the releases section, then wait for Travis to build the tag and confirm that the releases are added to the tag.
+14. Push the tag, with ```git push --tags```.
 
-15. Switch to the *develop* branch and pull changes, if any.
+15. Verify that the tag shows up under the releases section, then wait for Travis to build the tag and confirm that the releases are added to the tag.
 
-16. Pull the *release-${major}-${minor}* branch into the *develop* branch.
+16. Switch to the *develop* branch and pull changes, if any.
 
-17. Delete the *release-${major}-${minor}* branch.
+17. Pull the *release-${major}-${minor}* branch into the *develop* branch.
 
-18. Update the version numbers to *${major}-${minor++}-SNAPSHOT*, verify the change and push it.
+18. Delete the *release-${major}-${minor}* branch.
+
+19. Update the version numbers to *${major}-${minor++}-SNAPSHOT*, verify the change and push it to the *develop* branch.
