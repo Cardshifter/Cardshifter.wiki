@@ -36,4 +36,4 @@ In order to create a release you have to at least do the following steps:
 
 17. Delete the *release-${major}-${minor}* branch.
 
-18. Update the version numbers to *${major}-${minor++}*, verify the change and push it.
+18. Update the version numbers to *${major}-${minor++}-SNAPSHOT*, verify the change and push it.
