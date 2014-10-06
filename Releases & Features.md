@@ -2,6 +2,22 @@ On this page you will find information about our releases and upcoming features.
 
 #### Releases
 
+##### Alpha - 0.3
+
+- Added a lobby when playing multiplayer
+- Added a launcher that can launch both the stand-alone client and the multiplayer version.
+- Improved the GUI
+- Added a mulligan functionality to exchange individual cards when game starts
+- Various bug-fixes
+- Improved AIs. More AIs to choose from
+
+##### Alpha - 0.2
+This will be our second release where the intention is to have the networking working, it will feature the following changes over 0.1:
+
+- Some bug fixes in our Cardshifter game rule implementation.
+- A server
+- A GUI client that can connect to the server
+
 ##### Alpha - 0.1
 This will be our first release where we intend to have a game that is working to some intent, features will include:
 
@@ -11,13 +27,6 @@ This will be our first release where we intend to have a game that is working to
 
 This release will not feature a game client that is connected to the server and it will not be polished, it is an alpha version.
 
-##### Alpha - 0.2
-This will be our second release where the intention is to have the networking working, it will feature the following changes over 0.1:
-
-- Some bug fixes in our Cardshifter game rule implementation.
-- A server
-- A GUI client that can connect to the server
-
 #### Upcoming features
 
 We have a lot of features planned for future releases, this is a non-exhaustive list of them:
@@ -25,5 +34,4 @@ We have a lot of features planned for future releases, this is a non-exhaustive 
 - Extensive logging such that the game can be replayed.
 - A polished graphical interface.
 - Option to create custom cards.
-- Full implementation of our Cardshifter game.
 - A client launcher, which can automatically update to the newest version.
