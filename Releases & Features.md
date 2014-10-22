@@ -2,6 +2,16 @@ On this page you will find information about our releases and upcoming features.
 
 #### Releases
 
+##### Alpha - 0.4
+
+- Added a Deck Builder to the multiplayer client
+- Added date-time stamp to lobby chat messages
+- Improved Server stability
+- Added support for a new game mode, where damage is persistent on each turn
+- Various client improvements
+- New AI: AI Fighter
+- Changed game balance by making new cards
+
 ##### Alpha - 0.3
 
 - Added a lobby when playing multiplayer
