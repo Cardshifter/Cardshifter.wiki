@@ -8,7 +8,7 @@ The list will be arranged in the following way.  The systems will be divided int
 
 **The System** - The Registered EventHandlers - _The important Components or Classes involved_
 
-#ECSSystem#
+###ECSSystem###
 
 **ReplayRecordSystem** - ActionPerformEvent, GameOverEvent - _ReplayAction_
 
@@ -17,7 +17,7 @@ The list will be arranged in the following way.  The systems will be divided int
 **OnCreatureDiesDrawCard** - EntityRemoveEvent - _BattlefieldComponent, CardComponent, DrawStartCards_
 
 
-#SpecificActionTargetSystem#
+###SpecificActionTargetSystem###
 
-#SpecificActionSystem#
+###SpecificActionSystem###
 
