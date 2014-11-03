@@ -8,6 +8,8 @@ The list will be arranged in the following way.  The systems will be divided int
 
 **The System** - The Registered EventHandlers - _The important Components or Classes involved_
 
+Any time a `ResourceRetriever` is listed in the important classes, an ECSResource component is involved.  
+
 ###ECSSystem###
 
 **ReplayRecordSystem** - ActionPerformEvent, GameOverEvent - _ReplayAction_
@@ -16,6 +18,11 @@ The list will be arranged in the following way.  The systems will be divided int
 
 **OnCreatureDiesDrawCard** - EntityRemoveEvent - _BattlefieldComponent, CardComponent, DrawStartCards_
 
+**UntilEndOfOwnerTurnSystem** - PhaseEndEvent - _Entity_
+
+**AttackDamageHealAtEndOfTurn** - PhaseEndEvent - _BattlefieldComponent, ResourceRetriever_
+
+**AISystem** - ActionPerformEvent, StartGameEvent - _AIComponent_
 
 ###SpecificActionTargetSystem###
 
