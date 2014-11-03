@@ -6,13 +6,11 @@ A number of systems already exist to support the functionality of the base Cards
 
 The list will be arranged in the following way.  The systems will be divided into 3 sections, one section for each of the three superclasses.  Each system in the list will follow this format:
 
-**The System** - The Registered EventHandlers - _The important Components or Classes involved_
+**The System** - The Registered EventHandlers - _The important Components or Classes involved_ - Description of what the system does
 
 Any time a `ResourceRetriever` is listed in the important classes, an ECSResource component is involved.  
 
 ###ECSSystem###
-
-**ReplayRecordSystem** - ActionPerformEvent, GameOverEvent - _ReplayAction_
 
 **CannotUseUnknownCards** - ActionAllowedCheckEvent - _CardComponent, ComponentRetriever_
 
@@ -22,9 +20,32 @@ Any time a `ResourceRetriever` is listed in the important classes, an ECSResourc
 
 **AttackDamageHealAtEndOfTurn** - PhaseEndEvent - _BattlefieldComponent, ResourceRetriever_
 
-**AISystem** - ActionPerformEvent, StartGameEvent - _AIComponent_
+**DamageConstantWhenOutOfCardsSystem** - DrawCardFailedEvent - _ResourceRetriever_
+
+**DrawCardAtBeginningOfTurnSystem** - PhaseStartEvent - _DrawStartCards_
+
+**DrawStartCards** - None - _DeckComponent, HandComponent, CardComponent, DrawCardFailedEvent, DrawCardEvent_ 
+
+**LimitedHandSizeSystem** - DrawCardEvent
+
+**MulliganSingleCards** - TargetableCheckEvent, ActionAllowedCheckEvent - _ActionComponent, PlayerComponent, CardComponent, DeckComponent, PhaseController, DrawStartCards_
+
+**RemoveDeadEntityFromZoneSystem** - EntityRemoveEvent - _CardComponent, ZoneComponent_
+
+**GainResourceSystem** - PhaseStartEvent - _ECSResource, ECSResourceMap_
+
+**LimitedActionsPerTurnSystem** - PhaseStartEvent, ActionPerformEvent - _ECSAction, PhaseController_
+
+**PerformerMustBeCurrentPlayer** - ActionAllowedCheckEvent - _PhaseController_
 
 ###SpecificActionTargetSystem###
 
 ###SpecificActionSystem###
 
+###Core Systems##
+
+These systems are used by the Core and are not designed to be used for modding.
+
+**AISystem** - ActionPerformEvent, StartGameEvent - _AIComponent_
+
+**ReplayRecordSystem** - ActionPerformEvent, GameOverEvent - _ReplayAction_
