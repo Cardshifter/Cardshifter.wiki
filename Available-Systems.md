@@ -20,7 +20,7 @@ ECSSystem simply contains `void startGame(ECSGame game);`
 
 `UntilEndOfOwnerTurnSystem` - PhaseEndEvent - _Entity_ - **Adds a supplied system to the game, and removes it at the end of the turn.**
 
-`AttackDamageHealAtEndOfTurn` - PhaseEndEvent - _BattlefieldComponent, ResourceRetriever_
+`AttackDamageHealAtEndOfTurn` - PhaseEndEvent - _BattlefieldComponent, ResourceRetriever_ - **Return the health of all units on the battlefield to full at the end of the turn.**
 
 `DamageConstantWhenOutOfCardsSystem` - DrawCardFailedEvent - _ResourceRetriever_
 
