@@ -60,11 +60,37 @@ Registered to `TargetableCheckEvent`.
 
 ###SpecificActionSystem###
 
-Registered to `ActionAllowedCheckEvent` and `ActionPerformEvent`.
+Registered to `ActionAllowedCheckEvent` and `ActionPerformEvent`. By subclassing this system, a system will be registered to both of these events.  However, many of these systems only implement code for one of these events.  The events that the subclass implements are listed in the registered events section.
 
 **DestroyAfterUseSystem** - ActionPerformEvent - _none_
 
 **EntityCannotUseSystem** - ActionAllowedCheckEvent - _Entity_
+
+**HealAfterAttackSystem** - ActionPerformEvent - _ResourceRetriever_
+
+**OpponentCannotUseSystem** - ActionAllowedCheckEvent - _CardComponent, PlayerComponent_
+
+**ScrapSystem** - ActionAllowedCheckEvent, ActionPerformEvent - _CardComponent, BattlefieldComponent, ResourceRetriever_
+
+**DiscardExchangeSystem** - ActionPerformEvent - _CardComponent, DrawStartCards_
+
+**UseCostSystem** - ActionAllowedCheckEvent, ActionPerformEvent - _ResourceRetriever, ECSResourceData_
+
+**AttackDamageAccumulating** - ActionAllowedCheckEvent, ActionPerformEvent - _PlayerComponent, DamageEvent, AttackEvent, ResourceRetriever, ECSGame_
+
+**AttackDamageYGO** - ActionAllowedCheckEvent, ActionPerformEvent - _PlayerComponent, DamageEvent, ResourceRetriever, ECSGame_
+
+**AttackOnBattlefield** - ActionAllowedCheckEvent - _BattlefieldComponent_
+
+**AttackSickness** - ActionAllowedCheckEvent - _ResourceRetriever_
+
+**EnchantPerform** - ActionPerformEvent - _ResourceRetriever_
+
+**PlayEntersBattlefieldSystem** - ActionPerformEvent - _CardComponent, BattlefieldComponent_
+
+**PlayFromHandSystem** - ActionAllowedCheckEvent - _HandComponent_
+
+**EffectActionSystem** - ActionPerformEvent - _EffectComponent_
 
 ###Core Systems##
 
