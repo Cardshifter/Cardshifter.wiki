@@ -48,15 +48,23 @@ ECSSystem simply contains `void startGame(ECSGame game);`
 
 **RestoreResourcesToSystem** - PhaseStartEvent - _ResourceRetriever_
 
-**ReplayPlaybackSystem** - StartGameEvent - _AIComponent, PlayerComponent, ActionComponent_ 
-
 ###SpecificActionTargetSystem###
 
 Registered to `TargetableCheckEvent`.
 
+**EffectTargetFilterSystem** - TargetableCheckEvent - _FilterComponent_
+
+**EnchantTargetCreatureTypes** - TargetableCheckEvent - _CreatureTypeComponent, CardComponent, BattlefieldComponent_
+
+**AttackTargetMinionsFirstThenPlayer** - TargetableCheckEvent - _CardComponent, BattlefieldComponent, PlayerComponent, ResourceRetriever, PhaseController_
+
 ###SpecificActionSystem###
 
 Registered to `ActionAllowedCheckEvent` and `ActionPerformEvent`.
+
+**DestroyAfterUseSystem** - ActionPerformEvent - _none_
+
+**EntityCannotUseSystem** - ActionAllowedCheckEvent - _Entity_
 
 ###Core Systems##
 
@@ -65,3 +73,7 @@ These systems are used by the Core and are not designed to be used for modding.
 **AISystem** - ActionPerformEvent, StartGameEvent - _AIComponent_
 
 **ReplayRecordSystem** - ActionPerformEvent, GameOverEvent - _ReplayAction_
+
+**ReplayPlaybackSystem** - StartGameEvent - _AIComponent, PlayerComponent, ActionComponent_ 
+
+**NextStepReplayActionSystem** - ActionAllowedCheckEvent - _static class inside ReplayPlaybackSystem_
