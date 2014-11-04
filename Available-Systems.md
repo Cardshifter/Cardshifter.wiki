@@ -12,6 +12,8 @@ Any time a `ResourceRetriever` is listed in the important classes, an ECSResourc
 
 ###ECSSystem###
 
+ECSSystem simply contains `void startGame(ECSGame game);`
+
 **CannotUseUnknownCards** - ActionAllowedCheckEvent - _CardComponent, ComponentRetriever_
 
 **OnCreatureDiesDrawCard** - EntityRemoveEvent - _BattlefieldComponent, CardComponent, DrawStartCards_
@@ -38,9 +40,23 @@ Any time a `ResourceRetriever` is listed in the important classes, an ECSResourc
 
 **PerformerMustBeCurrentPlayer** - ActionAllowedCheckEvent - _PhaseController_
 
+**RestoreResourcesSystem** - PhaseStartEvent - _ECSResource, ECSResourceMap_
+
+**TurnStartSystem** - PhaseChangeEvent - _Phase_
+
+**GameOverIfNoHealth** - ResourceValueChange - _ECSResource, PlayerComponent_
+
+**RestoreResourcesToSystem** - PhaseStartEvent - _ResourceRetriever_
+
+**ReplayPlaybackSystem** - StartGameEvent - _AIComponent, PlayerComponent, ActionComponent_ 
+
 ###SpecificActionTargetSystem###
 
+Registered to `TargetableCheckEvent`.
+
 ###SpecificActionSystem###
+
+Registered to `ActionAllowedCheckEvent` and `ActionPerformEvent`.
 
 ###Core Systems##
 
