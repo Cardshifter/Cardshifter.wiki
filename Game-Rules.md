@@ -2,7 +2,7 @@
 
 ####General rules
 
-Each player has access to the same array of 25 cards. Upon starting a game with a player or AI, the player is prompted to build a deck. The player may also load a deck previously saved from a previous game. Each deck must contain exactly 30 cards, with no more than 3 copies of any individual card per deck. 
+Each player has access to the same library of 25 cards. More will be added in future releases. Upon starting a game with a player or AI, the player is prompted to build a deck to play with from the library. The player may also load a deck previously saved from a previous game. Each deck must contain exactly 30 cards, with no more than 3 copies of any individual card per deck. 
 
 Before the game begins, each player draws a hand of 5 cards, and is given the opportunity to mulligan none, any or all of those 5 cards once for new cards. The cards chosen for mulligan are reshuffled into the deck.
 
@@ -14,7 +14,9 @@ Each card has a cost in either Mana or Scrap.  Each turn, the players' Mana Tota
 
 To gain Scrap, a player takes a Scrap-able card that is currently in their field and places it in their discard pile.  Scrap only depletes when it is used, and is only accumulated when cards are Scrapped. 
 
-The goal of the game is reduce the other players health to zero.  Each player starts with 10 health.  Damage is caused to the other player by attacking them directly with units or by spillover damage.  (spells are not currently in the game yet)
+####Goal
+
+The goal of the game is reduce the other players health to zero.  Each player starts with 10 health.  Damage is caused to the other player by attacking them directly with units or by spillover damage. Spells are not currently in the game; they will be in a future release.
 
 ####Card types
 
