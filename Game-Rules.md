@@ -1,16 +1,33 @@
-Each player starts with a deck of 52 cards.  The cards range in strength from 1 to 13, and there are four of each strength in the deck.
+<u>Rules effective for game version: 0.4 official</u>
 
-Before the game begins, each player draws a hand of 5 cards.  The rest of their cards are placed to the side and comprise their Draw deck.  Once destroyed, scrapped, or used, cards are placed in a pile next to the draw deck called the Discard pile.
+####General rules
 
-Starting with a randomly chosen player, play alternates back and forth between the players.  The player may play as many cards as they can afford to play during their turn.
+Each player has access to the same array of 25 cards. Upon starting a game with a player or AI, the player is prompted to build a deck. The player may also load a deck previously saved from a previous game. Each deck must contain exactly 30 cards, with no more than 3 copies of any individual card per deck. 
 
-Each card has a cost in either Mana or Scrap.  Each turn, the players Mana Total increases by 1, starting with 1 on the first turn.  Mana is returned to the current Mana Total at the start of each turn.  Unused mana is lost at the end of a turn.
-To gain scrap, a player takes a card that is currently in their field and places it in their discard pile.  Scrap only depletes when it is used, and is only accumulated when cards are scrapped. 
+Before the game begins, each player draws a hand of 5 cards, and is given the opportunity to mulligan none, any or all of those 5 cards once for new cards. The cards chosen for mulligan are reshuffled into the deck.
+
+The remaining cards are placed to the side and comprise the player's Draw deck.  Once destroyed, scrapped, or used, cards are placed in a pile next to the draw deck called the Discard pile.
+
+Starting with a randomly chosen player, play alternates back and forth between the players.  The player may play as many cards as they can afford to play during their turn. 
+
+Each card has a cost in either Mana or Scrap.  Each turn, the players' Mana Total increases by 1, starting with 1 on the first turn.  Mana is returned to the current Mana Total at the start of each turn.  Unused mana is lost at the end of a turn.
+
+To gain Scrap, a player takes a Scrap-able card that is currently in their field and places it in their discard pile.  Scrap only depletes when it is used, and is only accumulated when cards are Scrapped. 
 
 The goal of the game is reduce the other players health to zero.  Each player starts with 10 health.  Damage is caused to the other player by attacking them directly with units or by spillover damage.  (spells are not currently in the game yet)
+
+####Card types
+
+There are currently 3 types of cards. More will be supported in later versions.
+
+- Bios: These cards have 0 or more Strength points, and 1 or more Health points. They can be Upgraded but not Scrapped. They are cast using Mana points and they are used for attacking and defending.
+
+- Mechs: These cards have 0 or more Strength points, and 1 or more Health points, as well as a Scrap value. They can be scrapped, but not upgraded. They are cast using Mana points and they are used for attacking and defending.
+
+- Upgrades: These cards have 0 or more Strength points, and 0 or more Health points. They cannot be cast onto the playing field as standalone, they have to be cast upon an eligible creature card. They increase the Strength and/or Health of the target by their own Strength and Health values. These cards are cast with Scrap points and are discarded along with the target if it is destroyed. 
+
+####Game flow
 
 Each player has a Field in front of them which contains all of the units that they have played.  When a unit is played, it has the Sickness on that turn and may not attack until the next turn.  A player may choose to attack with any unit that does not have the sickness.  There is no limit to the number of units that a player may have on the field.
 
 When a player attacks, if the opposing player has any units in their field, the attacking player must direct their attack against one of those units.  If they have no units in their field, the opposing player may be attacked directly.  If attacking a unit, the Strength of the attacking unit is compared against the Health of the defending unit.  If it is greater, the defending unit is destroyed, and any extra damage carries over against that player as Spillover Damage.  The Strength of the defending unit is also compared against the Health of the attacking unit, and if it is greater, the attacking unit is destroyed.
- 
-(the rules for spells/buffs are not in here yet but they are in the game)
