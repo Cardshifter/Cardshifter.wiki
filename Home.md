@@ -31,5 +31,6 @@ Should you wish to make a new client based on our current client, you will find 
 - <u>Official website</u>: Get news and information about the Cardshifter game and the team behind it. 
 - <u>Snapshots</u>: Download pre-release playable versions of the game. Please check the Releases section in Github for the latest official release.
 - <u>Q&A</u>: Ask a question to the team about any aspect of the game or project not directly related to technical things. Discuss game rules, UI design and other things like that.
+- <u>Chat room</u>: Join the chat room on Stack Exchange where the team hangs out. 
 - <u>Network</u>: See a timeline of the various branches and events in this repository.
 - <u>Waffle</u>: See all issues sorted by their progression. Comment on issues and even assign yourself to work on them. 
