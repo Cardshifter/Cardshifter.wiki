@@ -1,12 +1,12 @@
 ####Welcome to the Cardshifter wiki!
 --------------------------------
 
-Here you will find a variety of technical information about the game development. If you are a developer and wish to contribute, here is a brief overview of the pages. 
+Here you will find a variety of technical information about the game's development. If you are a developer and wish to contribute, here is a brief overview of the pages. 
 
 _P.S.: Make sure to expand the **Pages** section on your right._
 
 ----------
-#####Developer Guidelines | Releases & Features | Sub-modules | Game Rules
+#####Developer Guidelines | Releases & Features | Sub modules | Game Rules
 
 Those are good starting points to familiarize yourself with the structure and guidelines of the project, and should make it easier to dig into the code and work with other developers. Please read them carefully and contact us with any question you may have. 
 
@@ -28,9 +28,9 @@ Should you wish to make a new client based on our current client, you will find 
 ----------
 #####External links
 
-- <u>Official website</u>: Get news and information about the Cardshifter game and the team behind it. 
-- <u>Snapshots</u>: Download pre-release playable versions of the game. Please check the Releases section in Github for the latest official release.
-- <u>Q&A</u>: Ask a question to the team about any aspect of the game or project not directly related to technical things. Discuss game rules, UI design and other things like that.
-- <u>Chat room</u>: Join the chat room on Stack Exchange where the team hangs out. 
-- <u>Network</u>: See a timeline of the various branches and events in this repository.
-- <u>Waffle</u>: See all issues sorted by their progression. Comment on issues and even assign yourself to work on them. 
+- [Official website](http://www.cardshifter.com/): Get news and information about the Cardshifter game and the team behind it. 
+- [Snapshots](http://www.cardshifter.com/releases): Download pre-release playable versions of the game. Please check the Releases section in Github for the latest official release.
+- [Q&A](http://www2.zomis.net/tcg-creation/): Ask a question to the team about any aspect of the game or project not directly related to technical things. Discuss game rules, UI design and other things like that.
+- [Chat room](http://chat.stackexchange.com/rooms/16134/tcg-creation): Join the chat room on Stack Exchange where the team hangs out. 
+- [Network](https://github.com/Cardshifter/Cardshifter/network): See a timeline of the various branches and events in this repository.
+- [Waffle](https://waffle.io/Cardshifter/Cardshifter): See all issues sorted by their progression. Comment on issues and even assign yourself to work on them. 
