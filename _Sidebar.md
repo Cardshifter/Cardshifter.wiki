@@ -1,0 +1,6 @@
+<u>External links</u><br />
+[Official website](http://www.cardshifter.com/)<br />
+[Snapshots](http://www.cardshifter.com/releases)<br />
+[Q&A](http://www2.zomis.net/tcg-creation/)<br />
+[Network](https://github.com/Cardshifter/Cardshifter/network)<br />
+[Waffle](https://waffle.io/Cardshifter/Cardshifter)<br />
