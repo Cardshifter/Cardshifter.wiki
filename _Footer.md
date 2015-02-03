@@ -1,0 +1,1 @@
+Cardshifter Trading Card Game - [Contact Us](http://www.cardshifter.com/contact-us.html)
