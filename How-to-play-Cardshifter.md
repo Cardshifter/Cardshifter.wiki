@@ -15,3 +15,9 @@ You will first need to download the [latest release](https://github.com/Cardshif
 There is a server running at `dwarftowers.com | port 4242` that you may connect to and play with other players as well as AI players. Just choose your user name and connect to enter the lobby. If this is your first time playing Cardshifter, you may want to read the [Game Rules](https://github.com/Cardshifter/Cardshifter/wiki/Game-Rules).
 
 Once you are in the lobby, you can select the Deck Builder to build and save your own deck, or just invite a player or AI to a game, which will bring up the Deck builder where you can load an existing deck or create a new one. Then just select Start Game and enjoy!
+
+###Starting the server
+
+If you want to host your own server, to let other people connect to you, you need to start the server as follows:
+
+    java -jar -Djava.security.manager -Djava.security.policy==cardshifter-server-0.5.policy cardshifter-server-0.5.jar
