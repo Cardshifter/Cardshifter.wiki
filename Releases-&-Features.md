@@ -2,6 +2,18 @@ On this page you will find information about our releases and upcoming features.
 
 #### Releases
 
+##### Alpha - 0.5
+
+- Added support for cards with effects and abilities
+- Added some cards with various effects and abilities
+- Enhanced Deck Builder
+- Improved AI Decks
+- Server uses a modloader to load mods in a directory on startup
+- GUI Improvements
+- Added replays
+- Changed names of game types
+- Added security manager to Server
+
 ##### Alpha - 0.4
 
 - Added a Deck Builder to the multiplayer client
