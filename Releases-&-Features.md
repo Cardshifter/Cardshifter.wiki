@@ -2,6 +2,12 @@ On this page you will find information about our releases and upcoming features.
 
 #### Releases
 
+##### Alpha - 0.6 The *Groovy* release!
+
+- Added support for Groovy-based modding, which makes it a lot easier to create your own mods! See the provided mods for examples.
+- Added support for several card effects and triggers, with the Groovy-based modding
+- Changed the layout in JavaFX
+
 ##### Alpha - 0.5
 
 - Added support for cards with effects and abilities
