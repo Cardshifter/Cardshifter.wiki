@@ -5,8 +5,11 @@ On this page you will find information about our releases and upcoming features.
 ##### Alpha - 0.6 The *Groovy* release!
 
 - Added support for Groovy-based modding, which makes it a lot easier to create your own mods! See the provided mods for examples.
-- Added support for several card effects and triggers, with the Groovy-based modding
+- Added support for several card effects and triggers, with the Groovy-based modding.
+- Added a new mod, "Mythos"
+- Added a [modding guide](https://github.com/Cardshifter/Cardshifter/tree/groovy/Documentation) to help new modders get started.
 - Changed the layout in JavaFX
+- Did a major clean-up of unused and/or redundant code. 
 
 ##### Alpha - 0.5
 
