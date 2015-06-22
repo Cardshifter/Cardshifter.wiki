@@ -36,6 +36,18 @@ Then, you need to select _Gradle_ as your external model:
 
 ![Select Gradle](http://i.imgur.com/ZXjsl4a.png)
 
-Then you should see a screen like this, albeit the paths will be different according to what directory the project is in on your computer. Just make sure the end of your path is `build.gradle`. 
+Then you should see a screen like this, albeit the paths will be different according to what directory the project is in on your computer. Just make sure the end of your path is `build.gradle`. Then just click **Finish** at the bottom. 
 
 ![build.gradle](http://i.imgur.com/VYv5pIc.png)
+
+It will take a bit to build the project, a minute or two at most. Once it is done building, you should see a screen with the project folders on the left. You might see a notice like this one. If so, click **Add root**.
+
+![add root](http://i.imgur.com/6QSAVr1.png)
+
+Then, you will want to Right-click (or Ctrl+Click on OS X) the very top `Cardshifter` directory, then select _Open module settings_ (towards the bottom):
+
+![module settings](http://i.imgur.com/UYDu9nT.png)
+
+Then go to _Project Settings -> Project_ and choose _Project language level_ **8** (Lambdas, type annotations, etc):
+
+![Java 8](http://i.imgur.com/srHtFWE.png)
