@@ -24,6 +24,8 @@ The following tutorials will be focused on IntelliJ IDEA, including screenshots.
 
 ---
 
+_Note: The colors might look different depending on the color setting you use, but all the things should be in the same place._
+
 After you install and start IDEA, you will want to _Import Project_
 
 ![Import](http://i.imgur.com/dxHvWWn.png)
