@@ -56,4 +56,4 @@ Then go to _Project Settings -> Project_ and choose _Project language level_ **8
 
 ##What now?
 
-Keep going to [#2) Running the application](https://github.com/Cardshifter/Cardshifter/wiki/2)-Running-the-application)
+Keep going to [Running the application](https://github.com/Cardshifter/Cardshifter/wiki/2)-Running-the-application)
