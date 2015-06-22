@@ -8,11 +8,13 @@ That said...
 
 ##Synchronize
 
-First, you need to [download and install Git](https://git-scm.com/downloads), our version control system. This works on all operating systems, and is usually operated from the console/terminal on your computer. Once that is done, you need to select a directory on our PC to keep Cardshifter content. Create a directory of your choice, like `C:\Cardshifter` (Windows) or `/Users/yourname/Cardshifter` (Mac OS X). 
+First, you need to [download and install Git](https://git-scm.com/downloads), our version control system. This works on all operating systems, and is usually operated from the console/terminal on your computer. Once that is done, you need a directory/folder on your PC to keep Cardshifter content. Create a directory of your choice, like `C:\Cardshifter` (Windows) or `/Users/yourname/Cardshifter` (Mac OS X). 
 
-Once you have that set up, open your terminal, set it to your current directory using `cd C:\Cardshifter` or whatever it is. Then, type `git checkout develop` 
+Once you have that set up, open your terminal, set it to your current directory using `cd C:\Cardshifter` (or whatever it is). Then, type `git checkout develop` which will download the files from the repository to your local directory.
 
-Some of this can also be done using the web interface on [Github](https://github.com/Cardshifter/Cardshifter), although it is significantly more limited. You can create a [Pull Request](https://github.com/Cardshifter/Cardshifter/compare/develop...master) or [Fork](https://github.com/Cardshifter/Cardshifter/compare#fork-destination-box) the repository as well, if you would rather. 
+_For a list of other useful Git commands, [see this list that we put together](https://github.com/Phrancis/JavaExercises/blob/master/git-instructions-for-phrancis.txt)_
+
+Some file editing can also be done using the web interface on [Github](https://github.com/Cardshifter/Cardshifter), although it is significantly more limited, and does not allow you to build and run the gme. You can create a [Pull Request](https://github.com/Cardshifter/Cardshifter/compare/develop...master) or [Fork](https://github.com/Cardshifter/Cardshifter/compare#fork-destination-box) the repository as well, if you would rather. 
 
 ---
 
