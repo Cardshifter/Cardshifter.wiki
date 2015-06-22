@@ -1,4 +1,4 @@
-#Getting started with the repository
+#Getting started with development
 
 If you are here, you are either a developer or modder looking to create or modify content or code. Good. This page is intended to get you started with as few issues as possible. If you need any help, please drop by our **[chat room](http://chat.stackexchange.com/rooms/16134/tcg-creation)** and we will help the best we can. If you don't have access to talk there, **just [post an issue](https://github.com/Cardshifter/Cardshifter/issues/new) saying you need chat access**, along with your user name, and we will grant you access. 
 
@@ -6,6 +6,16 @@ That said...
 
 ---
 
+##Synchronize
+
 First, you need to [download and install Git](https://git-scm.com/downloads), our version control system. This works on all operating systems, and is usually operated from the console/terminal on your computer. Once that is done, you need to select a directory on our PC to keep Cardshifter content. Create a directory of your choice, like `C:\Cardshifter` (Windows) or `/Users/yourname/Cardshifter` (Mac OS X). 
 
-Once you have that set up, open your terminal, set it to your desired directory using `cd C:\Cardshifter` or whatever it is. Then, type `git checkout develop`. 
+Once you have that set up, open your terminal, set it to your current directory using `cd C:\Cardshifter` or whatever it is. Then, type `git checkout develop` 
+
+Some of this can also be done using the web interface on [Github](https://github.com/Cardshifter/Cardshifter), although it is significantly more limited. You can create a [Pull Request](https://github.com/Cardshifter/Cardshifter/compare/develop...master) or [Fork](https://github.com/Cardshifter/Cardshifter/compare#fork-destination-box) the repository as well, if you would rather. 
+
+---
+
+##Get local
+
+To be able to modify the files, you will need some kind of editor. We **strongly recommend [IntelliJ IDEA](https://www.jetbrains.com/idea/download/)** as that is what most of the team uses. However, it is possible to get it working with [Eclipse](https://eclipse.org/downloads/) as well. It is _not_ been tested with Netbeans. 
