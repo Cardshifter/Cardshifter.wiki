@@ -1,6 +1,6 @@
 #2) Running the application
 
-Assuming you want through [Step 1](https://github.com/Cardshifter/Cardshifter/wiki/1)-Getting-started-with-development), here is where we pick up.
+Assuming you want through [Step 1: Getting-started-with-development](https://github.com/Cardshifter/Cardshifter/wiki/1), here is where we pick up.
 
 ---
 
