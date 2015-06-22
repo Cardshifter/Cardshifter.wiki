@@ -1,4 +1,4 @@
-#Getting started with development
+#1) Getting started with development
 
 If you are here, you are either a developer or modder looking to create or modify content or code. Good. This page is intended to get you started with as few issues as possible. If you need any help, please drop by our **[chat room](http://chat.stackexchange.com/rooms/16134/tcg-creation)** and we will help the best we can. If you don't have access to talk there, **just [post an issue](https://github.com/Cardshifter/Cardshifter/issues/new) saying you need chat access**, along with your user name, and we will grant you access. 
 
@@ -53,3 +53,7 @@ Then, you will want to Right-click (or Ctrl+Click on OS X) the very top `Cardshi
 Then go to _Project Settings -> Project_ and choose _Project language level_ **8** (Lambdas, type annotations, etc):
 
 ![Java 8](http://i.imgur.com/srHtFWE.png)
+
+##What now?
+
+Keep going to [#2) Running the application](https://github.com/Cardshifter/Cardshifter/wiki/2)-Running-the-application)
