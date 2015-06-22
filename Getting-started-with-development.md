@@ -18,4 +18,24 @@ Some of this can also be done using the web interface on [Github](https://github
 
 ##Get local
 
-To be able to modify the files, you will need some kind of editor. We **strongly recommend [IntelliJ IDEA](https://www.jetbrains.com/idea/download/)** as that is what most of the team uses. However, it is possible to get it working with [Eclipse](https://eclipse.org/downloads/) as well. It is _not_ been tested with Netbeans. 
+To be able to modify the files, you will need some kind of Java editor. We **strongly recommend [IntelliJ IDEA](https://www.jetbrains.com/idea/download/)** as that is what most of the team uses. However, it is possible to get it working with [Eclipse](https://eclipse.org/downloads/) as well. It has _not_ been tested with Netbeans. 
+
+The following tutorials will be focused on IntelliJ IDEA, including screenshots.
+
+---
+
+After you install and start IDEA, you will want to _Import Project_
+
+![Import](http://i.imgur.com/dxHvWWn.png)
+
+... then browse to the _Cardshifter_ directory you checked out using Git. 
+
+![Browse to Cardshifter](http://i.imgur.com/8xMUGlZ.png)
+
+Then, you need to select _Gradle_ as your external model:
+
+![Select Gradle](http://i.imgur.com/ZXjsl4a.png)
+
+Then you should see a screen like this, albeit the paths will be different according to what directory the project is in on your computer. Just make sure the end of your path is `build.gradle`. 
+
+![build.gradle](http://i.imgur.com/VYv5pIc.png)
