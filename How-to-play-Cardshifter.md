@@ -12,12 +12,15 @@ You will first need to download the [latest release](https://github.com/Cardshif
 
 ###Connect and play!
 
-There is a server running at `dwarftowers.com | port 4242` that you may connect to and play with other players as well as AI players. Just choose your user name and connect to enter the lobby. If this is your first time playing Cardshifter, you may want to read the [Game Rules](https://github.com/Cardshifter/Cardshifter/wiki/Game-Rules).
+There is a server running at `dwarftowers.com | port 4242` that you may connect to and play with other players as well as AI players. Just choose your user name and connect to enter the lobby. If this is your first time playing Cardshifter, you may want to read the Game Rules:
+
+- [Cyborg Chronicles](http://stats.zomis.net/io-web/cyborg-chronicles/game-rules) mod.
+- Mythos mod: TBD.
 
 Once you are in the lobby, select the mod that you want to play and then you can select the Deck Builder to build and save your own deck, or just invite a player or AI to a game, which will bring up the Deck builder where you can load an existing deck or create a new one. Then just select Start Game and enjoy!
 
 ###Starting the server
 
-If you want to host your own server, to let other people connect to you, you need to start the server as follows:
+If you want to start a local server, just type this in the terminal/console:
 
     java -jar cardshifter-server-<version>.jar
