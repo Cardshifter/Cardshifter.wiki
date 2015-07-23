@@ -12,7 +12,7 @@ First, you need to [download and install Git](https://git-scm.com/downloads), ou
 
 Once you have that set up, open your terminal, set it to your current directory using `cd C:\Cardshifter` (or whatever it is). Then, type `git checkout develop` which will download the files from the repository to your local directory.
 
-_For a list of other useful Git commands, [see this list that we put together](https://github.com/Phrancis/JavaExercises/blob/master/git-instructions-for-phrancis.txt)_
+_For a list of other useful Git commands, [see this list that we put together](https://github.com/Cardshifter/extra-resources/blob/master/git-build-etc./git-instructions.txt)_
 
 Some file editing can also be done using the web interface on [Github](https://github.com/Cardshifter/Cardshifter), although it is significantly more limited, and does not allow you to build and run the gme. You can create a [Pull Request](https://github.com/Cardshifter/Cardshifter/compare/develop...master) or [Fork](https://github.com/Cardshifter/Cardshifter/compare#fork-destination-box) the repository as well, if you would rather. 
 
