@@ -12,6 +12,8 @@ You can double-press <kbd>shift</kbd> to open the code base search. You will fir
 
 If so, try to reproduce the settings in the above screenshot.
 
+**Important note:** You might need to set the Working Directory to point to: `/Cardshifter/extra-resources`
+
 Barring that, you should get something like this:
 
 ![Game Client](http://i.imgur.com/C8c3bZJ.png)
