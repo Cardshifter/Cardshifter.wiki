@@ -32,3 +32,9 @@ Again double-tap <kbd>shift</kbd> but look for `ServerMain.java`. Again, go to _
 This is also normal, and will be addressed in later releases. There is nothing about the Cardshifter server that will compromise security. At your option, type <kbd>y</kbd> then <kbd>enter</kbd>. If you instead type <kbd>n</kbd>, the server will shut down and nothing else will happen.
 
 Granted you've selected <kbd>y</kbd> at the last selection, your local server will start. Then, you can run `GameClient.java` as explained above. This should allow you to connect to your local server `127.0.0.1:4242` and join the lobby, and invite one of the AIs to a game. 
+
+---
+
+##Gradle
+
+If you wish to build the game, you will need to do so using Gradle, which should already be set up correctly in IDEA. You can run Gradle commands from the console/terminal from the same directory as you use for Git. Here are the [most important commands to know](https://github.com/Cardshifter/extra-resources/blob/master/git-build-etc./gradle-instructions.txt).
