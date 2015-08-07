@@ -12,7 +12,7 @@ You can double-press <kbd>shift</kbd> to open the code base search. You will fir
 
 If so, try to reproduce the settings in the above screenshot.
 
-**Note:** You need to set the Working directory to point to: `Cardshifter/extra-resources` to be able to use the predefined decks.
+**Note:** You need to set the Working directory to point to `Cardshifter/extra-resources` to be able to use the predefined decks.
 
 Barring that, you should get something like this:
 
