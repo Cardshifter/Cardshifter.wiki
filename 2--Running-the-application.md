@@ -43,7 +43,7 @@ Granted you've selected <kbd>y</kbd> at the last selection, your local server wi
 
 You need to set up the working directory for the client and server. This can be done through the Run/Debug Configurations menu in IDEA. Go to _Run -> Edit configurations..._ to edit this setting. Set the working directory to `Cardshifter/extra-resources` for both client and server.
 
-![Server configuration](http://i.imgur.com/nE09VpZ.png)
+![Server configuration](http://i.imgur.com/AuXQwvv.png)
 
 This enables the predefined mods (from `extra-resources/mods`) to be found by the server. Without any mods no game can be started. For the client, this enables the predefined decks to be shown in the deck builder (from `extra-resources/decks`).
 
