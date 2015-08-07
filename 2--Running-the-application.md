@@ -12,7 +12,7 @@ You can double-press <kbd>shift</kbd> to open the code base search. You will fir
 
 If so, try to reproduce the settings in the above screenshot.
 
-**Note:** You need to set the Working directory to point to `Cardshifter/extra-resources` to be able to use the predefined decks.
+**Note:** You need to set the Working directory to point to `Cardshifter/extra-resources` to be able to use the predefined decks. See "Setting up the working directory" below.
 
 Barring that, you should get something like this:
 
@@ -34,6 +34,18 @@ Again double-tap <kbd>shift</kbd> but look for `ServerMain.java`. Again, go to _
 This is also normal, and will be addressed in later releases. There is nothing about the Cardshifter server that will compromise security. At your option, type <kbd>y</kbd> then <kbd>enter</kbd>. If you instead type <kbd>n</kbd>, the server will shut down and nothing else will happen.
 
 Granted you've selected <kbd>y</kbd> at the last selection, your local server will start. Then, you can run `GameClient.java` as explained above. This should allow you to connect to your local server `127.0.0.1:4242` and join the lobby, and invite one of the AIs to a game. 
+
+**Note:** You need to set the Working directory to point to `Cardshifter/extra-resources` to be able to start games. See "Setting up the working directory" below.
+
+---
+
+##Setting up the working directory
+
+You need to set up the working directory for the client and server. This can be done through the Run/Debug Configurations menu in IDEA. Go to _Run -> Edit configurations..._ to edit this setting. Set the working directory to `Cardshifter/extra-resources` for both client and server.
+
+![Server configuration](http://i.imgur.com/nE09VpZ.png)
+
+This enables the predefined mods (from `extra-resources/mods`) to be found by the server. Without any mods no game can be started. For the client, this enables the predefined decks to be shown in the deck builder (from `extra-resources/decks`).
 
 ---
 
