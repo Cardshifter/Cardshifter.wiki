@@ -18,3 +18,14 @@ This is where the core development of the game components happens. The repositor
 
 - [`libgdx-ui`](https://github.com/Cardshifter/Cardshifter/tree/libgdx-ui): Development of the libGDX Java game client is done here. This, along with the web client, will be how someone actually _plays_ Cardshifter.
 
+####[HTML-Client](https://github.com/Cardshifter/HTML-Client)
+
+- [`master`](https://github.com/Cardshifter/HTML-Client/tree/master): If you play Cardshifter using the web client, it is running code from this branch. Code is added to `master` after it is tested and functional. 
+
+-[`develop`](https://github.com/Cardshifter/HTML-Client/tree/develop): Code added to the web client which is not ready for release yet. 
+
+####[Cardshifter.com website](https://github.com/Cardshifter/cardshifter.github.io)
+
+- [`master`](https://github.com/Cardshifter/cardshifter.github.io/tree/master): This branch contains the official Cardshifter.com website. Updates are pushed to this branch when content is added.
+
+_Other branches are usually used for adding content not ready to publish yet._
