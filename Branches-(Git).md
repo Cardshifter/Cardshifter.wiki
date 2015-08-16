@@ -1,4 +1,4 @@
-_Last update: 2015-08-15_
+_Last update: 2015-08-16_
 
 Cardshifter development uses the Git version control system. This allows for development to happen independently by multiple programmers and designers together, and for all that work to be merged together for releases. This page will give an overview of the primary branches for each repository. 
 
@@ -22,7 +22,7 @@ This is where the core development of the game components happens. The repositor
 
 - [`master`](https://github.com/Cardshifter/HTML-Client/tree/master): If you play Cardshifter using the web client, it is running code from this branch. Code is added to `master` after it is tested and functional. 
 
--[`develop`](https://github.com/Cardshifter/HTML-Client/tree/develop): Code added to the web client which is not ready for release yet. 
+- [`develop`](https://github.com/Cardshifter/HTML-Client/tree/develop): Code added to the web client which is not ready for release yet. 
 
 ####[Cardshifter.com website](https://github.com/Cardshifter/cardshifter.github.io)
 
