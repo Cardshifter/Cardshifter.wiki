@@ -2,6 +2,24 @@ On this page you will find information about our releases and upcoming features.
 
 #### Releases
 
+##### Alpha - 0.6.1
+
+During the development of this release a new client has sprung up in it's own repository. Say hello to [the web client](https://github.com/Cardshifter/HTML-Client)! A version of this client is hosted at [play.cardshifter.com](http://play.cardshifter.com/).
+
+- Improved UI of the LibGDX client
+- Documented cardshifter-api
+- Added Greek and Hindu cardset for Mythos
+- Added Mythos decks
+- Added effects to Cyborg-Chronicles Bio cardset
+- Tweaked cards
+- Added lots of explaining comments to groovy files
+- Changed cardset files to use the `.cardset` extension
+- Added support for card images with `imagePath`
+- Added mana upkeep cost override for Mythos with `manaUpkeep`
+- Changed syntax for enchantments ([docs](https://github.com/Cardshifter/Cardshifter/blob/d7fa137b633dde21f72f49432e9205748dd2bcf6/Documentation/3-%20Card%20Library%20-%20Spells.md#enchantments))
+- Added rules for user names (see [this issue](https://github.com/Cardshifter/Cardshifter/issues/354))
+- Fixed server bugs
+
 ##### Alpha - 0.6 The *Groovy* release!
 
 - Added support for Groovy-based modding, which makes it a lot easier to create your own mods! See the provided mods for examples.
@@ -65,4 +83,3 @@ We have a lot of features planned for future releases, this is a non-exhaustive 
 - Extensive logging such that the game can be replayed.
 - A polished graphical interface.
 - Option to create custom cards.
-- A client launcher, which can automatically update to the newest version.
