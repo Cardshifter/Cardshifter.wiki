@@ -4,7 +4,7 @@ On this page you will find information about our releases and upcoming features.
 
 ##### Alpha - 0.6.1
 
-During the development of this release a new client has sprung up in it's own repository. Say hello to [the web client](https://github.com/Cardshifter/HTML-Client)! A version of this client is hosted at [play.cardshifter.com](http://play.cardshifter.com/).
+During the development of this release a new client has sprung up in its own repository. Say hello to [the web client](https://github.com/Cardshifter/HTML-Client)! A version of this client is hosted at [play.cardshifter.com](http://play.cardshifter.com/).
 
 - Improved UI of the LibGDX client
 - Documented cardshifter-api
