@@ -9,7 +9,6 @@ During the development of this release a new client has sprung up in its own rep
 - Improved UI of the LibGDX client
 - Documented cardshifter-api
 - Added Greek and Hindu cardset for Mythos
-- Added Mythos decks
 - Added effects to Cyborg-Chronicles Bio cardset
 - Tweaked cards
 - Added lots of explaining comments to groovy files
