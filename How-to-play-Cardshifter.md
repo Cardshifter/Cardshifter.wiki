@@ -1,5 +1,9 @@
 The Cardshifter team strives to make the game not only fun and interesting, but also easy to use and compatible on many platforms. This page will guide you through a few simple steps to set up the game and start playing Cardshifter today!
 
+###Web client
+
+As of August 2015, Cardshifter has a web based client! You can use it by going to [play.cardshifter.com](http://play.cardshifter.com/). There is no installation required. The web client's source code is hosted in [its own Github repository](https://github.com/Cardshifter/HTML-Client/).
+
 ###Java version
 
 You will need Java 8 or above to be able to play Cardshifter. Java 8 by Oracle is completely free and works on all modern desktop operating systems.
