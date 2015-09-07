@@ -25,7 +25,7 @@ During the development of this release a new client has sprung up in its own rep
 - Added support for Groovy-based modding, which makes it a lot easier to create your own mods! See the provided mods for examples.
 - Added support for several card effects and triggers, with the Groovy-based modding.
 - Added a new mod, "Mythos"
-- Added a [modding guide](https://github.com/Cardshifter/Cardshifter/tree/groovy/Documentation) to help new modders get started.
+- Added a [modding guide](https://github.com/Cardshifter/Cardshifter/tree/master/Documentation) to help new modders get started.
 - Changed the layout in JavaFX
 - Did a major clean-up of unused and/or redundant code. 
 
