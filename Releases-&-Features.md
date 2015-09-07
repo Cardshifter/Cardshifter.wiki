@@ -18,6 +18,7 @@ During the development of this release a new client has sprung up in its own rep
 - Changed syntax for enchantments ([docs](https://github.com/Cardshifter/Cardshifter/blob/d7fa137b633dde21f72f49432e9205748dd2bcf6/Documentation/3-%20Card%20Library%20-%20Spells.md#enchantments))
 - Added rules for user names (see [this issue](https://github.com/Cardshifter/Cardshifter/issues/354))
 - Fixed server bugs
+- Removed the `cardshifter-console` module once and for all
 
 ##### Alpha - 0.6 The *Groovy* release!
 
