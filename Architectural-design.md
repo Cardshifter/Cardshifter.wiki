@@ -15,4 +15,4 @@ These goals should be the basis of any decision affecting the Cardshifter projec
 - **Portability** - Cardshifter should be runnable on all major platforms.
 
 # Overview
-Cardshifter uses the client-sever model. The client is the application a player uses to interact with Cardshifter and is the only direct contact most users will have with the project. The client's main responsibility is UI. The server runs as a non-interactive daemon responding to network requests and handles the meat of Cardshifter: game rules and game state. The client need not know anything about how the game works - just how to visualize and interact with it.
+Cardshifter uses the client-server model. The client is the application a player uses to interact with Cardshifter and is the only direct contact most users will have with the project. The client's main responsibility is UI. The server runs as a non-interactive process responding to network requests and handles the meat of Cardshifter: game rules and game state. The client need not know anything about how the game works - just how to visualize and interact with it.
