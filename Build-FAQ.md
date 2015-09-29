@@ -1,3 +1,6 @@
+### I get `bash: gradlew: command not found` or similar errors.
+Prefix the command with `./` to tell the shell that you're running a command from the current working directory rather than from `PATH`.
+
 ### There are errors when I try to Run both the server and a Java client at the same time in IDEA.
 This is caused by IDEA trying to rebuild the project each time you press Run. Disable this under `Run -> Edit configurations...` by removing "Make" from "Before launch". Do this for the class you run last or both. You can manually build the project through IDEA with `Build -> Make project`.
 
@@ -14,3 +17,6 @@ The manifest is sometimes not generated properly when not running from a clean s
 
 ### The tests take so long to run! I'm only interested in one/a few tests while developing.
 I agree! You can run the tests of a single module to cut down the running time: try `gradlew clean :cardshifter-core:test` or `gradlew clean :cardshifter-server:test`. Just make sure to run the whole test suite before pushing.
+
+### Building the LibGDX client fails this error message: `Could not find com.cardshifter:cardshifter-api:0.6.1-SNAPSHOT` (or any other version).
+You need to install the main project to your local Maven repository. `cd` to the project root directory and run `gradlew install`.
