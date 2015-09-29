@@ -1,6 +1,4 @@
-#Welcome to the Cardshifter wiki!
-
-Here you will find a variety of technical information about the game's development. If you are a developer and wish to contribute, you've come to the right place. 
+Welcome to the Cardshifter wiki! Here you will find a variety of technical information about the game's development. If you are a developer and wish to contribute, you've come to the right place. 
 
 _P.S.: Make sure to expand the **Pages** section on your right._
 
@@ -20,10 +18,6 @@ Welcome aboard! Below is a list of pages you'll probably want to check out.
 #####Developer Guidelines | Releases & Features | Sub modules | Game Rules
 
 Those are good starting points to familiarize yourself with the structure and guidelines of the project, and should make it easier to dig into the code and work with other developers. Please read them carefully and contact us with any question you may have. 
-
-#####Available Systems
-
-This exhaustive list of available systems is documented carefully and updated regularly, and will be a precious help in contributing to the code base, whether to work on Issues or add new functionality & features. Please refer to it frequently as you contribute to Cardshifter development. 
 
 #####Creating a release
 
