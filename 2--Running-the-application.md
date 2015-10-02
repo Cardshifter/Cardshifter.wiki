@@ -1,30 +1,10 @@
-#2) Running the application
-
 Assuming you want through [Step 1: Getting started with development](https://github.com/Cardshifter/Cardshifter/wiki/1--Getting-started-with-development), here is where we pick up.
 
----
+_If you need help, don't hesitate to ask [in chat](http://chat.stackexchange.com/rooms/16134/cardshifter-tcg)._
 
-##Running the client
+## Running the server
 
-You can double-press <kbd>shift</kbd> to open the code base search. You will first want to search for `GameClient.java`, then go to the _Run_ menu, which should start this application. You might get a menu like this:
-
-![](http://i.imgur.com/aPRAtTS.png)
-
-If so, try to reproduce the settings in the above screenshot.
-
-**Note:** You need to set the Working directory to point to `Cardshifter/extra-resources` to be able to use the predefined decks. See "Setting up the working directory" below.
-
-Barring that, you should get something like this:
-
-![Game Client](http://i.imgur.com/C8c3bZJ.png)
-
-If that works, great! If not, please consult the [chat room](http://chat.stackexchange.com/rooms/16134/tcg-creation). You can start a local game using the setting at the bottom (make sure you select an AI). 
-
----
-
-##Running the server
-
-Again double-tap <kbd>shift</kbd> but look for `ServerMain.java`. Again, go to _Run -> Run_ from there. Watch the console in IDEA. You should get a console message like:
+You can double-press <kbd>shift</kbd> to open the code base search. You will first want to search for `ServerMain.java` then go to the _Run_ menu and press <kbd>Run</kbd>, which should start the application. Watch the console in IDEA. You should get a console message like:
 
     No security manager has been installed, you need to install one to be protected against malicious mods, 
     please refer to the documentation to install a correct security manager.
@@ -37,9 +17,7 @@ Granted you've selected <kbd>y</kbd> at the last selection, your local server wi
 
 **Note:** You need to set the Working directory to point to `Cardshifter/extra-resources` to be able to start games. See "Setting up the working directory" below.
 
----
-
-##Setting up the working directory
+### Setting up the working directory
 
 You need to set up the working directory for the client and server. This can be done through the Run/Debug Configurations menu in IDEA. Go to _Run -> Edit configurations..._ to edit this setting. Set the working directory to `Cardshifter/extra-resources` for both client and server.
 
@@ -47,8 +25,12 @@ You need to set up the working directory for the client and server. This can be 
 
 This enables the predefined mods (from `extra-resources/mods`) to be found by the server. Without any mods no game can be started. For the client, this enables the predefined decks to be shown in the deck builder (from `extra-resources/decks`).
 
----
-
-##Gradle
+### Gradle
 
 If you wish to build the game, you will need to do so using Gradle, which should already be set up correctly in IDEA. You can run Gradle commands from the console/terminal from the same directory as you use for Git. Here are the [most important commands to know](https://github.com/Cardshifter/extra-resources/blob/master/git-build-etc./gradle-instructions.txt).
+
+## Running the client
+
+You can now connect to your local server through the client at [play.cardshifter.com](http://play.cardshifter.com)! In the server browser, choose <kbd>Local host</kbd>.
+
+If you wish to make changes to the client, check out the web client's repository at [Cardshifter/HTML-Client](https://github.com/Cardshifter/HTML-Client). You can always [ask in chat](http://chat.stackexchange.com/rooms/16134/cardshifter-tcg) too!
