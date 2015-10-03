@@ -4,7 +4,7 @@ There are currently several game clients which can interact with the Cardshifter
 
 Development for a native browser-based client has begun in July 2015 when the team decided that it would be advantageous for the potential player as well as developer to have a fully fledged client requiring no installation or downloads whatsoever, where a new player can just pick a server, log in, and start playing. The web client is now the main game client.
 
-The client uses a mixture of HTML5, CSS3, AngularJS and similar web-oriented technologies. The source code resides in the **[HTML-Client](https://github.com/Cardshifter/HTML-Client)** repository. There are plans to host it on a public web server once it is functional. The URL will be added here when that is done. 
+The client uses a mixture of HTML5, CSS3, AngularJS and similar web-oriented technologies. The source code resides in the **[HTML-Client](https://github.com/Cardshifter/HTML-Client)** repository. To access the web client from a web browser, navigate to [play.carshifter.com](http://play.cardshifter.com/).
 
 ## libGDX client:
 
