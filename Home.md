@@ -15,7 +15,7 @@ Welcome aboard! Below is a list of pages you'll probably want to check out.
 
 ##Pages
 
-#####Developer Guidelines | Releases & Features | Sub modules | Game Rules
+#####[Developer Guidelines](https://github.com/Cardshifter/Cardshifter/wiki/Developer-Guidelines) | [Releases & Features](https://github.com/Cardshifter/Cardshifter/wiki/Releases-&-Features) | [Sub modules](https://github.com/Cardshifter/Cardshifter/wiki/Sub-modules)
 
 Those are good starting points to familiarize yourself with the structure and guidelines of the project, and should make it easier to dig into the code and work with other developers. Please read them carefully and contact us with any question you may have. 
 
