@@ -2,7 +2,7 @@ Welcome to the Cardshifter wiki! Here you will find a variety of technical infor
 
 _P.S.: Make sure to expand the **Pages** section on your right._
 
-##New around here?
+## New around here?
 Welcome aboard! Below is a list of pages you'll probably want to check out.
 
 1. ***How do I get set up?*** [[Getting started with development|1- Getting started with development]] and [[Running the application|2- Running the application]] is a guide to setting up the build environment and running your local copy of Cardshifter. If you're having trouble with the build, check out the [[Build FAQ]] page or ask [in chat](http://chat.stackexchange.com/rooms/16134/tcg-creation).
@@ -13,22 +13,22 @@ Welcome aboard! Below is a list of pages you'll probably want to check out.
 
 3. ***Where should I put my changes?*** [Fork this repository](https://help.github.com/articles/fork-a-repo/) and make sure to base your changes off the `develop` branch. For more info about branches, see [[Branches (Git)]]. When your patch is ready, [open a pull request](https://help.github.com/articles/using-pull-requests/) to get it reviewed.
 
-##Pages
+## Pages
 
-#####[Developer Guidelines](https://github.com/Cardshifter/Cardshifter/wiki/Developer-Guidelines) | [Releases & Features](https://github.com/Cardshifter/Cardshifter/wiki/Releases-&-Features) | [Sub modules](https://github.com/Cardshifter/Cardshifter/wiki/Sub-modules)
+##### [Developer Guidelines](https://github.com/Cardshifter/Cardshifter/wiki/Developer-Guidelines) | [Releases & Features](https://github.com/Cardshifter/Cardshifter/wiki/Releases-&-Features) | [Sub modules](https://github.com/Cardshifter/Cardshifter/wiki/Sub-modules)
 
 Those are good starting points to familiarize yourself with the structure and guidelines of the project, and should make it easier to dig into the code and work with other developers. Please read them carefully and contact us with any question you may have. 
 
-#####Creating a release
+##### Creating a release
 
 Detailed instructions on creating a new release. Please do synchronize with developers in the [chat room](http://chat.stackexchange.com/rooms/16134/tcg-creation) as new releases are significant undertakings. 
 
-#####Develop another client
+##### Develop another client
 
 Should you wish to make a new client based on our current client, you will find instructions there. 
 
 ----------
-#####External links
+##### External links
 
 - [Official website](http://www.cardshifter.com/): Get news and information about the Cardshifter game and the team behind it. 
 - [Snapshots](http://www.cardshifter.com/releases): Download pre-release playable versions of the game. Please check the Releases section in Github for the latest official release.
