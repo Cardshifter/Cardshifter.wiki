@@ -2,7 +2,7 @@ The Cardshifter team strives to make the game not only fun and interesting, but 
 
 ## Web client
 
-As of August 2015, Cardshifter has a web based client! You can use it by going to [play.cardshifter.com](http://play.cardshifter.com/). No installation is required. There's usually a couple of servers to choose from.
+As of August 2015, Cardshifter has a web based client! You can use it by going to [cardshifter.zomis.net](http://cardshifter.zomis.net). No installation is required. There's usually a couple of servers to choose from.
 
 The web client's source code is hosted in [its own Github repository](https://github.com/Cardshifter/HTML-Client/).
 
