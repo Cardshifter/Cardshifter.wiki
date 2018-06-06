@@ -30,7 +30,7 @@ Should you wish to make a new client based on our current client, you will find 
 ----------
 ##### External links
 
-- [Official website](http://www.cardshifter.com/): Get news and information about the Cardshifter game and the team behind it. 
+- [Official website](http://cardshifter.zomis.net/): Get news and information about the Cardshifter game and the team behind it. 
 - [Snapshots](http://www.cardshifter.com/releases): Download pre-release playable versions of the game. Please check the Releases section in Github for the latest official release.
 - [Q&A](http://www2.zomis.net/tcg-creation/): Ask a question to the team about any aspect of the game or project not directly related to technical things. Discuss game rules, UI design and other things like that.
 - [Chat room](http://chat.stackexchange.com/rooms/16134/tcg-creation): Join the chat room on Stack Exchange where the team hangs out. 
