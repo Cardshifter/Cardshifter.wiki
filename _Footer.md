@@ -1,1 +1,1 @@
-Cardshifter Trading Card Game - [Contact Us](mailto:cardshifter@psychoproductions.net)
+Cardshifter Trading Card Game - [Contact Us](mailto:francis,v.gaboury@gmail.com)
