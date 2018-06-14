@@ -35,4 +35,3 @@ Should you wish to make a new client based on our current client, you will find 
 - [Q&A](http://www2.zomis.net/tcg-creation/): Ask a question to the team about any aspect of the game or project not directly related to technical things. Discuss game rules, UI design and other things like that.
 - [Chat room](http://chat.stackexchange.com/rooms/16134/tcg-creation): Join the chat room on Stack Exchange where the team hangs out. 
 - [Network](https://github.com/Cardshifter/Cardshifter/network): See a timeline of the various branches and events in this repository.
-- [Waffle](https://waffle.io/Cardshifter/Cardshifter): See all issues sorted by their progression. Comment on issues and even assign yourself to work on them. 
